@@ -1,9 +1,12 @@
 
 ![](preview.png)
 
-# Clash of Clans Calculator
+# Clash Of Clans Calculator
 
 ## Descrizione
 
-Un calcolatore per il gioco mobile "Clash Of Clans".  
-Date le molte cose da gestire a lungo andare, questo calcolatore ti permette di gestire il tutto con il miglior rapporto Costo/Tempo, in modo da spendere meno oro possibile al fine di avere più tempo a disposizione per racimolare più oro e durante stabilire quali saranno i prossimi potenziamenti.
+A calculator for the mobile game Clash of Clans.
+
+With so many upgrades and resources to manage over time, this tool helps you plan your progression by finding the best balance between cost and upgrade duration.
+
+The goal is to spend as little Gold as possible while making the most efficient use of available time, allowing you to gather more resources and plan your upcoming upgrades accordingly.
