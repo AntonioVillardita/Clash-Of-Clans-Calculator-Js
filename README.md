@@ -1,5 +1,5 @@
 
-![](preview.png)
+![](preview1.png)
 
 # Clash Of Clans Calculator
 
